@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Ravi",
+  "patient_dob": "1960-04-09",
+  "member_id": "HHP145310712",
+  "provider_name": "Stonebridge Physical Therapy",
+  "provider_npi": "1308246283",
+  "tax_id": "25-6175466",
+  "date_of_service": "2026-11-08",
+  "date_received": "2026-11-18",
+  "prior_auth": "PA5448604",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

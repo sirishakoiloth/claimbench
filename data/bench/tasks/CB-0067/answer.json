@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Underwood, Hannah",
+  "patient_dob": "1950-01-02",
+  "member_id": "HHP242907728",
+  "provider_name": "Bayside Imaging Center",
+  "provider_npi": "1202972992",
+  "tax_id": "70-6878862",
+  "date_of_service": "2026-10-24",
+  "date_received": "2026-11-07",
+  "prior_auth": "",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

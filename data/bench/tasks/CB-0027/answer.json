@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Whitaker, Ravi",
+  "patient_dob": "1996-08-17",
+  "member_id": "HHP365918391",
+  "provider_name": "Prairie Imaging Center",
+  "provider_npi": "1103993154",
+  "tax_id": "67-5361207",
+  "date_of_service": "2026-09-27",
+  "date_received": "2026-11-16",
+  "prior_auth": "",
+  "total_charge": 212.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

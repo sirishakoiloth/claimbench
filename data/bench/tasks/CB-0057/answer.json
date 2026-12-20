@@ -1,0 +1,37 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Daniel",
+  "patient_dob": "1958-11-10",
+  "member_id": "HHP941744891",
+  "provider_name": "Bayside Health Clinic",
+  "provider_npi": "2551313739",
+  "tax_id": "53-4428816",
+  "date_of_service": "2026-08-03",
+  "date_received": "2026-11-07",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_diagnosis",
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1",
+  "6.1"
+ ]
+}

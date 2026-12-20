@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Ravi",
+  "patient_dob": "1981-06-05",
+  "member_id": "HHP837395613",
+  "provider_name": "Prairie Internal Medicine",
+  "provider_npi": "2901396244",
+  "tax_id": "54-7109648",
+  "date_of_service": "2026-11-05",
+  "date_received": "2026-11-11",
+  "prior_auth": "",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

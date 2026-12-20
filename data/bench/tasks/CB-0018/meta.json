@@ -1,0 +1,9 @@
+{
+ "task_id": "CB-0018",
+ "scenario": "invalid_npi",
+ "difficulty": "hard",
+ "issues": [
+  "invalid_npi",
+  "total_mismatch"
+ ]
+}

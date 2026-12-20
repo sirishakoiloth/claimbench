@@ -1,0 +1,710 @@
+{
+ "providers": [
+  {
+   "npi": "2018159089",
+   "name": "Summit Imaging Center",
+   "tax_id": "37-1629072",
+   "enrolled": true
+  },
+  {
+   "npi": "2131860910",
+   "name": "Riverside Physical Therapy",
+   "tax_id": "38-2037872",
+   "enrolled": true
+  },
+  {
+   "npi": "1308246283",
+   "name": "Stonebridge Physical Therapy",
+   "tax_id": "25-6175466",
+   "enrolled": true
+  },
+  {
+   "npi": "1993518194",
+   "name": "Prairie Imaging Center",
+   "tax_id": "17-4455413",
+   "enrolled": true
+  },
+  {
+   "npi": "2797543230",
+   "name": "Harbor Physical Therapy",
+   "tax_id": "20-6037344",
+   "enrolled": true
+  },
+  {
+   "npi": "2749118628",
+   "name": "Prairie Diagnostic Imaging",
+   "tax_id": "53-3549877",
+   "enrolled": true
+  },
+  {
+   "npi": "2559797115",
+   "name": "Maple Grove Internal Medicine",
+   "tax_id": "44-8954050",
+   "enrolled": true
+  },
+  {
+   "npi": "1497465074",
+   "name": "Bayside Internal Medicine",
+   "tax_id": "55-3819383",
+   "enrolled": true
+  },
+  {
+   "npi": "2034236671",
+   "name": "Stonebridge Internal Medicine",
+   "tax_id": "20-3791163",
+   "enrolled": true
+  },
+  {
+   "npi": "1684656329",
+   "name": "Prairie Medical Group",
+   "tax_id": "20-3956442",
+   "enrolled": true
+  },
+  {
+   "npi": "1079244020",
+   "name": "Cedar Point Primary Care",
+   "tax_id": "63-9968948",
+   "enrolled": true
+  },
+  {
+   "npi": "1890786662",
+   "name": "Summit Health Clinic",
+   "tax_id": "60-2737064",
+   "enrolled": true
+  },
+  {
+   "npi": "1372159016",
+   "name": "Maple Grove Primary Care",
+   "tax_id": "10-3537804",
+   "enrolled": true
+  },
+  {
+   "npi": "2901396244",
+   "name": "Prairie Internal Medicine",
+   "tax_id": "54-7109648",
+   "enrolled": true
+  },
+  {
+   "npi": "1777741210",
+   "name": "Harbor Internal Medicine",
+   "tax_id": "53-5441883",
+   "enrolled": true
+  },
+  {
+   "npi": "1385280841",
+   "name": "Harbor Imaging Center",
+   "tax_id": "92-2526903",
+   "enrolled": true
+  },
+  {
+   "npi": "2253888533",
+   "name": "Bayside Medical Group",
+   "tax_id": "88-4274007",
+   "enrolled": true
+  },
+  {
+   "npi": "1387500477",
+   "name": "Lakeview Physical Therapy",
+   "tax_id": "43-4248823",
+   "enrolled": true
+  },
+  {
+   "npi": "2551313739",
+   "name": "Bayside Health Clinic",
+   "tax_id": "53-4428816",
+   "enrolled": true
+  },
+  {
+   "npi": "2511637268",
+   "name": "Harbor Family Medicine",
+   "tax_id": "91-6578712",
+   "enrolled": true
+  },
+  {
+   "npi": "1202972992",
+   "name": "Bayside Imaging Center",
+   "tax_id": "70-6878862",
+   "enrolled": true
+  },
+  {
+   "npi": "1018263305",
+   "name": "Cedar Point Imaging Center",
+   "tax_id": "42-4569852",
+   "enrolled": true
+  },
+  {
+   "npi": "2486205794",
+   "name": "North Hills Primary Care",
+   "tax_id": "76-8056971",
+   "enrolled": true
+  },
+  {
+   "npi": "2290222795",
+   "name": "Prairie Family Medicine",
+   "tax_id": "25-2036081",
+   "enrolled": true
+  }
+ ],
+ "members": [
+  {
+   "member_id": "HHP618066484",
+   "name": "Dimitrov, Nora",
+   "dob": "1978-09-18",
+   "coverage_start": "2023-12-29",
+   "coverage_end": "2026-04-10"
+  },
+  {
+   "member_id": "HHP145310712",
+   "name": "Dimitrov, Ravi",
+   "dob": "1960-04-09",
+   "coverage_start": "2025-07-02",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP168041773",
+   "name": "Okafor, Ethan",
+   "dob": "1980-01-25",
+   "coverage_start": "2023-04-14",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP397625709",
+   "name": "Okafor, Ravi",
+   "dob": "1977-04-23",
+   "coverage_start": "2022-12-26",
+   "coverage_end": "2026-04-29"
+  },
+  {
+   "member_id": "HHP365918391",
+   "name": "Whitaker, Ravi",
+   "dob": "1996-08-17",
+   "coverage_start": "2022-10-30",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP580529775",
+   "name": "Esposito, Grace",
+   "dob": "2004-09-07",
+   "coverage_start": "2024-05-13",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP820647678",
+   "name": "Hollis, Grace",
+   "dob": "1973-06-03",
+   "coverage_start": "2025-02-19",
+   "coverage_end": "2026-06-23"
+  },
+  {
+   "member_id": "HHP941744891",
+   "name": "Dimitrov, Daniel",
+   "dob": "1958-11-10",
+   "coverage_start": "2025-05-30",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP602227527",
+   "name": "Hollis, Wei",
+   "dob": "1954-05-05",
+   "coverage_start": "2023-10-08",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP993830661",
+   "name": "Hollis, Priya",
+   "dob": "1976-03-22",
+   "coverage_start": "2023-08-03",
+   "coverage_end": "2026-02-17"
+  },
+  {
+   "member_id": "HHP552342173",
+   "name": "Gupta, Hannah",
+   "dob": "1977-07-11",
+   "coverage_start": "2023-05-27",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP120919637",
+   "name": "Kowalski, Nora",
+   "dob": "1950-12-12",
+   "coverage_start": "2024-01-13",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP455943145",
+   "name": "Quinn, Leah",
+   "dob": "1990-01-13",
+   "coverage_start": "2023-04-01",
+   "coverage_end": "2026-06-11"
+  },
+  {
+   "member_id": "HHP946498388",
+   "name": "Hollis, Wei",
+   "dob": "1977-02-04",
+   "coverage_start": "2024-02-29",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP936442127",
+   "name": "Fischer, Kwame",
+   "dob": "1961-05-02",
+   "coverage_start": "2025-05-07",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP377679317",
+   "name": "Moreau, Daniel",
+   "dob": "1972-11-27",
+   "coverage_start": "2025-02-03",
+   "coverage_end": "2026-03-06"
+  },
+  {
+   "member_id": "HHP631085639",
+   "name": "Whitaker, Ethan",
+   "dob": "2003-09-19",
+   "coverage_start": "2022-10-24",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP838955107",
+   "name": "Fischer, Grace",
+   "dob": "1962-01-26",
+   "coverage_start": "2025-04-26",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP960742147",
+   "name": "Ibrahim, Aisha",
+   "dob": "1946-11-03",
+   "coverage_start": "2025-05-31",
+   "coverage_end": "2026-07-25"
+  },
+  {
+   "member_id": "HHP230650282",
+   "name": "Okafor, Maria",
+   "dob": "1949-05-28",
+   "coverage_start": "2024-07-28",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP767549003",
+   "name": "Esposito, James",
+   "dob": "1980-07-09",
+   "coverage_start": "2023-12-02",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP381207931",
+   "name": "Brennan, Priya",
+   "dob": "1960-02-06",
+   "coverage_start": "2022-11-12",
+   "coverage_end": "2026-04-03"
+  },
+  {
+   "member_id": "HHP427497052",
+   "name": "Quinn, Carlos",
+   "dob": "2004-05-21",
+   "coverage_start": "2024-09-08",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP291018544",
+   "name": "Ibrahim, Hannah",
+   "dob": "1973-09-22",
+   "coverage_start": "2024-03-12",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP887139069",
+   "name": "Quinn, Nora",
+   "dob": "1947-01-01",
+   "coverage_start": "2025-09-19",
+   "coverage_end": "2026-07-29"
+  },
+  {
+   "member_id": "HHP580022247",
+   "name": "Dimitrov, Zoe",
+   "dob": "1977-08-08",
+   "coverage_start": "2024-10-03",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP996159882",
+   "name": "Moreau, Ravi",
+   "dob": "1987-08-18",
+   "coverage_start": "2023-05-25",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP313271411",
+   "name": "Whitaker, Mateo",
+   "dob": "1958-04-11",
+   "coverage_start": "2024-02-04",
+   "coverage_end": "2026-04-08"
+  },
+  {
+   "member_id": "HHP998709387",
+   "name": "Esposito, Maria",
+   "dob": "1970-06-02",
+   "coverage_start": "2025-01-13",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP562504317",
+   "name": "Fischer, James",
+   "dob": "1985-12-09",
+   "coverage_start": "2025-06-04",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP643252063",
+   "name": "Vasquez, Sofia",
+   "dob": "1998-07-28",
+   "coverage_start": "2025-05-06",
+   "coverage_end": "2026-04-14"
+  },
+  {
+   "member_id": "HHP593333846",
+   "name": "Fischer, Priya",
+   "dob": "1989-05-02",
+   "coverage_start": "2024-06-17",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP490993793",
+   "name": "Kowalski, Nora",
+   "dob": "1973-01-09",
+   "coverage_start": "2024-04-24",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP482879064",
+   "name": "Fischer, Maria",
+   "dob": "1947-05-07",
+   "coverage_start": "2024-01-03",
+   "coverage_end": "2026-07-31"
+  },
+  {
+   "member_id": "HHP399497598",
+   "name": "Quinn, Mateo",
+   "dob": "1969-02-16",
+   "coverage_start": "2023-12-10",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP105315594",
+   "name": "Chen, Kwame",
+   "dob": "1960-09-25",
+   "coverage_start": "2024-09-10",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP523031348",
+   "name": "Alvarez, Sofia",
+   "dob": "1970-10-02",
+   "coverage_start": "2025-04-26",
+   "coverage_end": "2026-08-26"
+  },
+  {
+   "member_id": "HHP728765263",
+   "name": "Quinn, Daniel",
+   "dob": "1985-04-03",
+   "coverage_start": "2024-02-11",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP630633281",
+   "name": "Esposito, Sofia",
+   "dob": "1993-06-24",
+   "coverage_start": "2023-08-21",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP773592740",
+   "name": "Nakamura, Ravi",
+   "dob": "1997-12-17",
+   "coverage_start": "2025-01-03",
+   "coverage_end": "2026-09-20"
+  },
+  {
+   "member_id": "HHP641564293",
+   "name": "Sato, Maria",
+   "dob": "2003-09-25",
+   "coverage_start": "2025-01-14",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP242907728",
+   "name": "Underwood, Hannah",
+   "dob": "1950-01-02",
+   "coverage_start": "2024-07-13",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP154524949",
+   "name": "Underwood, Maria",
+   "dob": "1998-08-18",
+   "coverage_start": "2025-03-26",
+   "coverage_end": "2026-06-27"
+  },
+  {
+   "member_id": "HHP383245470",
+   "name": "Alvarez, Omar",
+   "dob": "1988-04-16",
+   "coverage_start": "2022-11-03",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP198721895",
+   "name": "Vasquez, Ravi",
+   "dob": "1992-09-18",
+   "coverage_start": "2025-06-05",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP968892055",
+   "name": "Chen, Kwame",
+   "dob": "1992-08-09",
+   "coverage_start": "2025-06-13",
+   "coverage_end": "2026-03-25"
+  },
+  {
+   "member_id": "HHP894384899",
+   "name": "Underwood, Omar",
+   "dob": "1991-04-08",
+   "coverage_start": "2024-07-03",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP614333244",
+   "name": "Vasquez, Sofia",
+   "dob": "1999-07-03",
+   "coverage_start": "2023-01-19",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP183184731",
+   "name": "Thornton, Daniel",
+   "dob": "1985-11-07",
+   "coverage_start": "2025-07-23",
+   "coverage_end": "2026-04-27"
+  },
+  {
+   "member_id": "HHP843981564",
+   "name": "Jansen, Leah",
+   "dob": "1961-11-24",
+   "coverage_start": "2023-12-17",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP621621687",
+   "name": "Ibrahim, Zoe",
+   "dob": "1945-08-02",
+   "coverage_start": "2025-01-26",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP412304764",
+   "name": "Whitaker, Ravi",
+   "dob": "1958-11-16",
+   "coverage_start": "2025-04-06",
+   "coverage_end": "2026-04-07"
+  },
+  {
+   "member_id": "HHP923742263",
+   "name": "Dimitrov, Nora",
+   "dob": "1974-08-15",
+   "coverage_start": "2024-03-21",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP118795268",
+   "name": "Jansen, Omar",
+   "dob": "1964-02-16",
+   "coverage_start": "2024-09-13",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP515375252",
+   "name": "Gupta, Carlos",
+   "dob": "1977-08-09",
+   "coverage_start": "2025-05-23",
+   "coverage_end": "2026-03-06"
+  },
+  {
+   "member_id": "HHP902607174",
+   "name": "Quinn, Kwame",
+   "dob": "1982-02-05",
+   "coverage_start": "2025-05-27",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP778248565",
+   "name": "Quinn, Kwame",
+   "dob": "1953-10-27",
+   "coverage_start": "2023-10-21",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP621989554",
+   "name": "Moreau, Maria",
+   "dob": "1968-04-16",
+   "coverage_start": "2025-03-10",
+   "coverage_end": "2026-04-04"
+  },
+  {
+   "member_id": "HHP584000187",
+   "name": "Moreau, Sofia",
+   "dob": "1945-08-22",
+   "coverage_start": "2024-12-05",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP439386217",
+   "name": "Dimitrov, Ethan",
+   "dob": "1971-06-13",
+   "coverage_start": "2025-01-11",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP527627946",
+   "name": "Dimitrov, Carlos",
+   "dob": "1993-06-27",
+   "coverage_start": "2025-10-23",
+   "coverage_end": "2026-07-10"
+  },
+  {
+   "member_id": "HHP371884545",
+   "name": "Lindqvist, Aisha",
+   "dob": "2002-12-10",
+   "coverage_start": "2025-10-02",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP487308683",
+   "name": "Nakamura, Kwame",
+   "dob": "1969-10-03",
+   "coverage_start": "2023-08-14",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP810793662",
+   "name": "Jansen, Mateo",
+   "dob": "1951-01-27",
+   "coverage_start": "2025-07-20",
+   "coverage_end": "2026-07-22"
+  },
+  {
+   "member_id": "HHP648642331",
+   "name": "Kowalski, Carlos",
+   "dob": "1960-05-14",
+   "coverage_start": "2024-12-26",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP971837845",
+   "name": "Underwood, Luis",
+   "dob": "1995-07-01",
+   "coverage_start": "2023-09-23",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP541185496",
+   "name": "Okafor, Leah",
+   "dob": "1950-01-24",
+   "coverage_start": "2024-09-05",
+   "coverage_end": "2026-03-31"
+  },
+  {
+   "member_id": "HHP152588544",
+   "name": "Romero, Daniel",
+   "dob": "1986-05-16",
+   "coverage_start": "2025-01-16",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP402522508",
+   "name": "Jansen, Kwame",
+   "dob": "1975-07-11",
+   "coverage_start": "2024-11-11",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP618812745",
+   "name": "Romero, Zoe",
+   "dob": "1986-04-10",
+   "coverage_start": "2024-05-12",
+   "coverage_end": "2026-06-20"
+  },
+  {
+   "member_id": "HHP273577842",
+   "name": "Chen, Carlos",
+   "dob": "1952-03-21",
+   "coverage_start": "2023-08-11",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP336250319",
+   "name": "Okafor, Ethan",
+   "dob": "2002-08-18",
+   "coverage_start": "2023-01-05",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP362084953",
+   "name": "Chen, Priya",
+   "dob": "1953-09-07",
+   "coverage_start": "2023-04-19",
+   "coverage_end": "2026-06-14"
+  },
+  {
+   "member_id": "HHP356760208",
+   "name": "Lindqvist, Kwame",
+   "dob": "1980-02-11",
+   "coverage_start": "2023-11-26",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP543220928",
+   "name": "Moreau, Grace",
+   "dob": "2001-01-24",
+   "coverage_start": "2024-09-08",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP907573045",
+   "name": "Brennan, Chloe",
+   "dob": "1969-05-11",
+   "coverage_start": "2022-11-18",
+   "coverage_end": "2026-08-09"
+  },
+  {
+   "member_id": "HHP837395613",
+   "name": "Quinn, Ravi",
+   "dob": "1981-06-05",
+   "coverage_start": "2024-04-06",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP512918974",
+   "name": "Moreau, Mateo",
+   "dob": "1950-05-08",
+   "coverage_start": "2024-08-10",
+   "coverage_end": "2027-12-31"
+  },
+  {
+   "member_id": "HHP134621185",
+   "name": "Nakamura, Chloe",
+   "dob": "1964-01-05",
+   "coverage_start": "2023-04-27",
+   "coverage_end": "2026-06-13"
+  },
+  {
+   "member_id": "HHP986469662",
+   "name": "Quinn, Omar",
+   "dob": "1945-02-13",
+   "coverage_start": "2023-01-27",
+   "coverage_end": "2027-12-31"
+  }
+ ]
+}

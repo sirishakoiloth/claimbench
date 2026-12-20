@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Kowalski, Carlos",
+  "patient_dob": "1960-05-14",
+  "member_id": "HHP648642331",
+  "provider_name": "Lakeview Physical Therapy",
+  "provider_npi": "1387500477",
+  "tax_id": "43-4248823",
+  "date_of_service": "2026-09-27",
+  "date_received": "2026-11-26",
+  "prior_auth": "",
+  "total_charge": 1585.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

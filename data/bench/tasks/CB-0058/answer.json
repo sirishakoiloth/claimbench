@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Esposito, James",
+  "patient_dob": "1980-07-09",
+  "member_id": "HHP767549003",
+  "provider_name": "Prairie Imaging Center",
+  "provider_npi": "1993518194",
+  "tax_id": "17-4455413",
+  "date_of_service": "2026-07-29",
+  "date_received": "2026-11-23",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Nora",
+  "patient_dob": "1974-08-15",
+  "member_id": "HHP923742263",
+  "provider_name": "Harbor Family Medicine",
+  "provider_npi": "2511637268",
+  "tax_id": "91-6578712",
+  "date_of_service": "2026-10-22",
+  "date_received": "2026-11-15",
+  "prior_auth": "",
+  "total_charge": 312.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "total_mismatch"
+ ],
+ "citations": [
+  "6.2"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Ethan",
+  "patient_dob": "1971-06-13",
+  "member_id": "HHP439386217",
+  "provider_name": "Stonebridge Medical Group",
+  "provider_npi": "1327423152",
+  "tax_id": "30-6433116",
+  "date_of_service": "2026-11-19",
+  "date_received": "2026-11-30",
+  "prior_auth": "",
+  "total_charge": 170.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "93000",
+    "icd": "I10",
+    "units": 1,
+    "charge": 60.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Okafor, Maria",
+  "patient_dob": "1949-05-28",
+  "member_id": "HHP230650282",
+  "provider_name": "Harbor Imaging Center",
+  "provider_npi": "1385280841",
+  "tax_id": "92-2526903",
+  "date_of_service": "2026-08-13",
+  "date_received": "2026-11-05",
+  "prior_auth": "",
+  "total_charge": 310.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "total_mismatch"
+ ],
+ "citations": [
+  "6.2"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Nora",
+  "patient_dob": "1974-08-15",
+  "member_id": "HHP923742263",
+  "provider_name": "Bayside Medical Group",
+  "provider_npi": "2253888533",
+  "tax_id": "88-4274007",
+  "date_of_service": "2026-09-26",
+  "date_received": "2026-11-22",
+  "prior_auth": "",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

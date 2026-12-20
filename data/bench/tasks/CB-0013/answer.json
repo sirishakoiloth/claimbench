@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Hollis, Wei",
+  "patient_dob": "1954-05-05",
+  "member_id": "HHP602227527",
+  "provider_name": "Prairie Diagnostic Imaging",
+  "provider_npi": "2749118621",
+  "tax_id": "53-3549877",
+  "date_of_service": "2026-10-21",
+  "date_received": "2026-11-07",
+  "prior_auth": "PA4112378",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

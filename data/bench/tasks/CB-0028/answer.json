@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Fischer, Kwame",
+  "patient_dob": "1961-05-02",
+  "member_id": "HHP936442127",
+  "provider_name": "Cedar Point Medical Group",
+  "provider_npi": "1409305657",
+  "tax_id": "19-4412616",
+  "date_of_service": "2026-10-04",
+  "date_received": "2026-11-19",
+  "prior_auth": "",
+  "total_charge": 173.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "E11.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "I10",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "I10",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

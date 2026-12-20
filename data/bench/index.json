@@ -1,0 +1,752 @@
+[
+ {
+  "task_id": "CB-0001",
+  "scenario": "clean",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0002",
+  "scenario": "clean",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0003",
+  "scenario": "clean",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0004",
+  "scenario": "clean",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0005",
+  "scenario": "clean",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0006",
+  "scenario": "clean",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0007",
+  "scenario": "clean",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0008",
+  "scenario": "clean",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0009",
+  "scenario": "clean",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0010",
+  "scenario": "clean",
+  "difficulty": "easy",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0011",
+  "scenario": "clean",
+  "difficulty": "medium",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0012",
+  "scenario": "clean",
+  "difficulty": "hard",
+  "issues": []
+ },
+ {
+  "task_id": "CB-0013",
+  "scenario": "invalid_npi",
+  "difficulty": "easy",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0014",
+  "scenario": "invalid_npi",
+  "difficulty": "medium",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0015",
+  "scenario": "invalid_npi",
+  "difficulty": "hard",
+  "issues": [
+   "invalid_npi",
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0016",
+  "scenario": "invalid_npi",
+  "difficulty": "easy",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0017",
+  "scenario": "invalid_npi",
+  "difficulty": "medium",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0018",
+  "scenario": "invalid_npi",
+  "difficulty": "hard",
+  "issues": [
+   "invalid_npi",
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0019",
+  "scenario": "invalid_npi",
+  "difficulty": "easy",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0020",
+  "scenario": "invalid_npi",
+  "difficulty": "medium",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0021",
+  "scenario": "invalid_npi",
+  "difficulty": "hard",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0022",
+  "scenario": "invalid_npi",
+  "difficulty": "easy",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0023",
+  "scenario": "invalid_npi",
+  "difficulty": "medium",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0024",
+  "scenario": "invalid_npi",
+  "difficulty": "hard",
+  "issues": [
+   "invalid_npi"
+  ]
+ },
+ {
+  "task_id": "CB-0025",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "easy",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0026",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "medium",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0027",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "hard",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0028",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "easy",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0029",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "medium",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0030",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "hard",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0031",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "easy",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0032",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "medium",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0033",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "hard",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0034",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "easy",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0035",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "medium",
+  "issues": [
+   "provider_not_enrolled"
+  ]
+ },
+ {
+  "task_id": "CB-0036",
+  "scenario": "provider_not_enrolled",
+  "difficulty": "hard",
+  "issues": [
+   "provider_not_enrolled",
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0037",
+  "scenario": "member_not_eligible",
+  "difficulty": "easy",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0038",
+  "scenario": "member_not_eligible",
+  "difficulty": "medium",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0039",
+  "scenario": "member_not_eligible",
+  "difficulty": "hard",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0040",
+  "scenario": "member_not_eligible",
+  "difficulty": "easy",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0041",
+  "scenario": "member_not_eligible",
+  "difficulty": "medium",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0042",
+  "scenario": "member_not_eligible",
+  "difficulty": "hard",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0043",
+  "scenario": "member_not_eligible",
+  "difficulty": "easy",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0044",
+  "scenario": "member_not_eligible",
+  "difficulty": "medium",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0045",
+  "scenario": "member_not_eligible",
+  "difficulty": "hard",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0046",
+  "scenario": "member_not_eligible",
+  "difficulty": "easy",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0047",
+  "scenario": "member_not_eligible",
+  "difficulty": "medium",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0048",
+  "scenario": "member_not_eligible",
+  "difficulty": "hard",
+  "issues": [
+   "member_not_eligible"
+  ]
+ },
+ {
+  "task_id": "CB-0049",
+  "scenario": "timely_filing",
+  "difficulty": "easy",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0050",
+  "scenario": "timely_filing",
+  "difficulty": "medium",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0051",
+  "scenario": "timely_filing",
+  "difficulty": "hard",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0052",
+  "scenario": "timely_filing",
+  "difficulty": "easy",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0053",
+  "scenario": "timely_filing",
+  "difficulty": "medium",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0054",
+  "scenario": "timely_filing",
+  "difficulty": "hard",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0055",
+  "scenario": "timely_filing",
+  "difficulty": "easy",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0056",
+  "scenario": "timely_filing",
+  "difficulty": "medium",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0057",
+  "scenario": "timely_filing",
+  "difficulty": "hard",
+  "issues": [
+   "missing_diagnosis",
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0058",
+  "scenario": "timely_filing",
+  "difficulty": "easy",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0059",
+  "scenario": "timely_filing",
+  "difficulty": "medium",
+  "issues": [
+   "timely_filing"
+  ]
+ },
+ {
+  "task_id": "CB-0060",
+  "scenario": "timely_filing",
+  "difficulty": "hard",
+  "issues": [
+   "timely_filing",
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0061",
+  "scenario": "missing_prior_auth",
+  "difficulty": "easy",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0062",
+  "scenario": "missing_prior_auth",
+  "difficulty": "medium",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0063",
+  "scenario": "missing_prior_auth",
+  "difficulty": "hard",
+  "issues": [
+   "missing_diagnosis",
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0064",
+  "scenario": "missing_prior_auth",
+  "difficulty": "easy",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0065",
+  "scenario": "missing_prior_auth",
+  "difficulty": "medium",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0066",
+  "scenario": "missing_prior_auth",
+  "difficulty": "hard",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0067",
+  "scenario": "missing_prior_auth",
+  "difficulty": "easy",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0068",
+  "scenario": "missing_prior_auth",
+  "difficulty": "medium",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0069",
+  "scenario": "missing_prior_auth",
+  "difficulty": "hard",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0070",
+  "scenario": "missing_prior_auth",
+  "difficulty": "easy",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0071",
+  "scenario": "missing_prior_auth",
+  "difficulty": "medium",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0072",
+  "scenario": "missing_prior_auth",
+  "difficulty": "hard",
+  "issues": [
+   "missing_prior_auth"
+  ]
+ },
+ {
+  "task_id": "CB-0073",
+  "scenario": "missing_diagnosis",
+  "difficulty": "easy",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0074",
+  "scenario": "missing_diagnosis",
+  "difficulty": "medium",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0075",
+  "scenario": "missing_diagnosis",
+  "difficulty": "hard",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0076",
+  "scenario": "missing_diagnosis",
+  "difficulty": "easy",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0077",
+  "scenario": "missing_diagnosis",
+  "difficulty": "medium",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0078",
+  "scenario": "missing_diagnosis",
+  "difficulty": "hard",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0079",
+  "scenario": "missing_diagnosis",
+  "difficulty": "easy",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0080",
+  "scenario": "missing_diagnosis",
+  "difficulty": "medium",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0081",
+  "scenario": "missing_diagnosis",
+  "difficulty": "hard",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0082",
+  "scenario": "missing_diagnosis",
+  "difficulty": "easy",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0083",
+  "scenario": "missing_diagnosis",
+  "difficulty": "medium",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0084",
+  "scenario": "missing_diagnosis",
+  "difficulty": "hard",
+  "issues": [
+   "missing_diagnosis"
+  ]
+ },
+ {
+  "task_id": "CB-0085",
+  "scenario": "total_mismatch",
+  "difficulty": "easy",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0086",
+  "scenario": "total_mismatch",
+  "difficulty": "medium",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0087",
+  "scenario": "total_mismatch",
+  "difficulty": "hard",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0088",
+  "scenario": "total_mismatch",
+  "difficulty": "easy",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0089",
+  "scenario": "total_mismatch",
+  "difficulty": "medium",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0090",
+  "scenario": "total_mismatch",
+  "difficulty": "hard",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0091",
+  "scenario": "total_mismatch",
+  "difficulty": "easy",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0092",
+  "scenario": "total_mismatch",
+  "difficulty": "medium",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0093",
+  "scenario": "total_mismatch",
+  "difficulty": "hard",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0094",
+  "scenario": "total_mismatch",
+  "difficulty": "easy",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0095",
+  "scenario": "total_mismatch",
+  "difficulty": "medium",
+  "issues": [
+   "total_mismatch"
+  ]
+ },
+ {
+  "task_id": "CB-0096",
+  "scenario": "total_mismatch",
+  "difficulty": "hard",
+  "issues": [
+   "total_mismatch"
+  ]
+ }
+]

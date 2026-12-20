@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Daniel",
+  "patient_dob": "1958-11-10",
+  "member_id": "HHP941744891",
+  "provider_name": "Oak Park Imaging Center",
+  "provider_npi": "2651788004",
+  "tax_id": "20-6263446",
+  "date_of_service": "2026-11-02",
+  "date_received": "2026-11-18",
+  "prior_auth": "PA9454442",
+  "total_charge": 1585.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

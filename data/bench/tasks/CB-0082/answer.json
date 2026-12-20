@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Kwame",
+  "patient_dob": "1982-02-05",
+  "member_id": "HHP902607174",
+  "provider_name": "Harbor Internal Medicine",
+  "provider_npi": "1777741210",
+  "tax_id": "53-5441883",
+  "date_of_service": "2026-11-04",
+  "date_received": "2026-11-19",
+  "prior_auth": "",
+  "total_charge": 140.0,
+  "lines": [
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 70.0
+   },
+   {
+    "cpt": "97110",
+    "icd": "",
+    "units": 1,
+    "charge": 70.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

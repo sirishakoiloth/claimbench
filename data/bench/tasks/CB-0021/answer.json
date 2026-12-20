@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Fischer, Grace",
+  "patient_dob": "1962-01-26",
+  "member_id": "HHP838955107",
+  "provider_name": "Summit Imaging Center",
+  "provider_npi": "2018159082",
+  "tax_id": "37-1629072",
+  "date_of_service": "2026-09-21",
+  "date_received": "2026-11-26",
+  "prior_auth": "PA4961813",
+  "total_charge": 1585.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

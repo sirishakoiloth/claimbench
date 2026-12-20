@@ -1,0 +1,8 @@
+{
+ "task_id": "CB-0091",
+ "scenario": "total_mismatch",
+ "difficulty": "easy",
+ "issues": [
+  "total_mismatch"
+ ]
+}

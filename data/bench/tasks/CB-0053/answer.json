@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Lindqvist, Aisha",
+  "patient_dob": "2002-12-10",
+  "member_id": "HHP371884545",
+  "provider_name": "Cedar Point Primary Care",
+  "provider_npi": "1079244020",
+  "tax_id": "63-9968948",
+  "date_of_service": "2026-05-05",
+  "date_received": "2026-11-24",
+  "prior_auth": "PA9998559",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Chen, Kwame",
+  "patient_dob": "1992-08-09",
+  "member_id": "HHP968892055",
+  "provider_name": "Harbor Family Medicine",
+  "provider_npi": "2511637268",
+  "tax_id": "91-6578712",
+  "date_of_service": "2026-08-17",
+  "date_received": "2026-11-10",
+  "prior_auth": "",
+  "total_charge": 280.0,
+  "lines": [
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   },
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Moreau, Maria",
+  "patient_dob": "1968-04-16",
+  "member_id": "HHP621989554",
+  "provider_name": "Harbor Imaging Center",
+  "provider_npi": "1385280841",
+  "tax_id": "92-2526903",
+  "date_of_service": "2026-10-06",
+  "date_received": "2026-11-24",
+  "prior_auth": "",
+  "total_charge": 170.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "R07.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "93000",
+    "icd": "R07.9",
+    "units": 1,
+    "charge": 60.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Moreau, Mateo",
+  "patient_dob": "1950-05-08",
+  "member_id": "HHP512918974",
+  "provider_name": "Summit Imaging Center",
+  "provider_npi": "2018159089",
+  "tax_id": "37-1629072",
+  "date_of_service": "2026-08-09",
+  "date_received": "2026-11-08",
+  "prior_auth": "",
+  "total_charge": 210.0,
+  "lines": [
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   },
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 70.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1"
+ ]
+}

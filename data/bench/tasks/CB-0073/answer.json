@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Moreau, Sofia",
+  "patient_dob": "1945-08-22",
+  "member_id": "HHP584000187",
+  "provider_name": "Bayside Medical Group",
+  "provider_npi": "2253888533",
+  "tax_id": "88-4274007",
+  "date_of_service": "2026-09-24",
+  "date_received": "2026-11-07",
+  "prior_auth": "",
+  "total_charge": 212.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

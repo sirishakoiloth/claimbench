@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Zoe",
+  "patient_dob": "1977-08-08",
+  "member_id": "HHP580022247",
+  "provider_name": "Prairie Family Medicine",
+  "provider_npi": "2290222798",
+  "tax_id": "25-2036081",
+  "date_of_service": "2026-11-03",
+  "date_received": "2026-11-11",
+  "prior_auth": "PA5989642",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

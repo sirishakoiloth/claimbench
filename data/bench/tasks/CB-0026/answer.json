@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Esposito, Maria",
+  "patient_dob": "1970-06-02",
+  "member_id": "HHP998709387",
+  "provider_name": "Oak Park Internal Medicine",
+  "provider_npi": "1516438839",
+  "tax_id": "93-8783213",
+  "date_of_service": "2026-11-01",
+  "date_received": "2026-11-23",
+  "prior_auth": "",
+  "total_charge": 212.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

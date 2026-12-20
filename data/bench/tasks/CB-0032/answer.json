@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Underwood, Omar",
+  "patient_dob": "1991-04-08",
+  "member_id": "HHP894384899",
+  "provider_name": "Lakeview Primary Care",
+  "provider_npi": "1068265127",
+  "tax_id": "15-1639693",
+  "date_of_service": "2026-10-14",
+  "date_received": "2026-11-11",
+  "prior_auth": "PA7540371",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

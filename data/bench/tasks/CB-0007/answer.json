@@ -1,0 +1,31 @@
+{
+ "fields": {
+  "patient_name": "Kowalski, Carlos",
+  "patient_dob": "1960-05-14",
+  "member_id": "HHP648642331",
+  "provider_name": "Prairie Internal Medicine",
+  "provider_npi": "2901396244",
+  "tax_id": "54-7109648",
+  "date_of_service": "2026-10-21",
+  "date_received": "2026-11-22",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R07.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "approve",
+ "reasons": [],
+ "citations": []
+}

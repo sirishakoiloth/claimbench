@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Fischer, Maria",
+  "patient_dob": "1947-05-07",
+  "member_id": "HHP482879064",
+  "provider_name": "Lakeview Physical Therapy",
+  "provider_npi": "1387500477",
+  "tax_id": "43-4248823",
+  "date_of_service": "2026-09-19",
+  "date_received": "2026-11-27",
+  "prior_auth": "",
+  "total_charge": 150.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "J06.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "90686",
+    "icd": "J06.9",
+    "units": 1,
+    "charge": 40.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

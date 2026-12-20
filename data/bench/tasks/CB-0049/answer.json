@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Lindqvist, Kwame",
+  "patient_dob": "1980-02-11",
+  "member_id": "HHP356760208",
+  "provider_name": "Prairie Internal Medicine",
+  "provider_npi": "2901396244",
+  "tax_id": "54-7109648",
+  "date_of_service": "2026-07-14",
+  "date_received": "2026-11-30",
+  "prior_auth": "",
+  "total_charge": 210.0,
+  "lines": [
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 70.0
+   },
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1"
+ ]
+}

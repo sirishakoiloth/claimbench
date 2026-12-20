@@ -1,0 +1,43 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Omar",
+  "patient_dob": "1945-02-13",
+  "member_id": "HHP986469662",
+  "provider_name": "Prairie Medical Group",
+  "provider_npi": "1684656329",
+  "tax_id": "20-3956442",
+  "date_of_service": "2026-07-19",
+  "date_received": "2026-11-19",
+  "prior_auth": "",
+  "total_charge": 158.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "E11.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "I10",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "I10",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing",
+  "total_mismatch"
+ ],
+ "citations": [
+  "4.1",
+  "6.2"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Gupta, Carlos",
+  "patient_dob": "1977-08-09",
+  "member_id": "HHP515375252",
+  "provider_name": "Summit Health Clinic",
+  "provider_npi": "1890786662",
+  "tax_id": "60-2737064",
+  "date_of_service": "2026-09-05",
+  "date_received": "2026-11-29",
+  "prior_auth": "",
+  "total_charge": 173.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "I10",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "E11.9",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

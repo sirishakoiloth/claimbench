@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Okafor, Ethan",
+  "patient_dob": "1980-01-25",
+  "member_id": "HHP168041773",
+  "provider_name": "Bayside Imaging Center",
+  "provider_npi": "1202972995",
+  "tax_id": "70-6878862",
+  "date_of_service": "2026-09-17",
+  "date_received": "2026-11-19",
+  "prior_auth": "PA7790957",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

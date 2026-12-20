@@ -1,0 +1,8 @@
+{
+ "task_id": "CB-0041",
+ "scenario": "member_not_eligible",
+ "difficulty": "medium",
+ "issues": [
+  "member_not_eligible"
+ ]
+}

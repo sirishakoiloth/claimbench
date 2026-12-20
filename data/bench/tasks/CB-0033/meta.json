@@ -1,0 +1,8 @@
+{
+ "task_id": "CB-0033",
+ "scenario": "provider_not_enrolled",
+ "difficulty": "hard",
+ "issues": [
+  "provider_not_enrolled"
+ ]
+}

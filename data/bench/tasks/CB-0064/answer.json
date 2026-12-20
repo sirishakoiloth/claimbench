@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Vasquez, Sofia",
+  "patient_dob": "1999-07-03",
+  "member_id": "HHP614333244",
+  "provider_name": "Bayside Health Clinic",
+  "provider_npi": "2551313739",
+  "tax_id": "53-4428816",
+  "date_of_service": "2026-10-13",
+  "date_received": "2026-11-08",
+  "prior_auth": "",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

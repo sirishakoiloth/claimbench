@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Whitaker, Ethan",
+  "patient_dob": "2003-09-19",
+  "member_id": "HHP631085639",
+  "provider_name": "Stonebridge Internal Medicine",
+  "provider_npi": "2034236671",
+  "tax_id": "20-3791163",
+  "date_of_service": "2026-08-14",
+  "date_received": "2026-11-14",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1"
+ ]
+}

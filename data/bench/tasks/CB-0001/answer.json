@@ -1,0 +1,31 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Carlos",
+  "patient_dob": "2004-05-21",
+  "member_id": "HHP427497052",
+  "provider_name": "Harbor Physical Therapy",
+  "provider_npi": "2797543230",
+  "tax_id": "20-6037344",
+  "date_of_service": "2026-11-07",
+  "date_received": "2026-11-23",
+  "prior_auth": "PA8672641",
+  "total_charge": 1585.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "approve",
+ "reasons": [],
+ "citations": []
+}

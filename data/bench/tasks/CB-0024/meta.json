@@ -1,0 +1,8 @@
+{
+ "task_id": "CB-0024",
+ "scenario": "invalid_npi",
+ "difficulty": "hard",
+ "issues": [
+  "invalid_npi"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Esposito, Maria",
+  "patient_dob": "1970-06-02",
+  "member_id": "HHP998709387",
+  "provider_name": "Harbor Internal Medicine",
+  "provider_npi": "1777741210",
+  "tax_id": "53-5441883",
+  "date_of_service": "2026-08-23",
+  "date_received": "2026-11-14",
+  "prior_auth": "",
+  "total_charge": 212.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Underwood, Omar",
+  "patient_dob": "1991-04-08",
+  "member_id": "HHP894384899",
+  "provider_name": "Harbor Internal Medicine",
+  "provider_npi": "1777741210",
+  "tax_id": "53-5441883",
+  "date_of_service": "2026-09-26",
+  "date_received": "2026-11-22",
+  "prior_auth": "",
+  "total_charge": 170.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "93000",
+    "icd": "I10",
+    "units": 1,
+    "charge": 60.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Ravi",
+  "patient_dob": "1960-04-09",
+  "member_id": "HHP145310712",
+  "provider_name": "Harbor Physical Therapy",
+  "provider_npi": "2797543230",
+  "tax_id": "20-6037344",
+  "date_of_service": "2026-10-29",
+  "date_received": "2026-11-06",
+  "prior_auth": "",
+  "total_charge": 210.0,
+  "lines": [
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   },
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 70.0
+   }
+  ]
+ },
+ "decision": "approve",
+ "reasons": [],
+ "citations": []
+}

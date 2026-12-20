@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Fischer, Maria",
+  "patient_dob": "1947-05-07",
+  "member_id": "HHP482879064",
+  "provider_name": "Bayside Health Clinic",
+  "provider_npi": "2551313739",
+  "tax_id": "53-4428816",
+  "date_of_service": "2026-10-02",
+  "date_received": "2026-11-22",
+  "prior_auth": "PA6550387",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

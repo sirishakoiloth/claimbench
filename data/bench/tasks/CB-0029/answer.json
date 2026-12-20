@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Kowalski, Carlos",
+  "patient_dob": "1960-05-14",
+  "member_id": "HHP648642331",
+  "provider_name": "Willow Creek Family Medicine",
+  "provider_npi": "1812646440",
+  "tax_id": "49-6992514",
+  "date_of_service": "2026-10-05",
+  "date_received": "2026-11-27",
+  "prior_auth": "PA1305566",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

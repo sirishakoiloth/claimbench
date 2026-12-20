@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Hollis, Wei",
+  "patient_dob": "1977-02-04",
+  "member_id": "HHP946498388",
+  "provider_name": "North Hills Health Clinic",
+  "provider_npi": "2938144492",
+  "tax_id": "42-5367697",
+  "date_of_service": "2026-10-24",
+  "date_received": "2026-11-25",
+  "prior_auth": "PA5151171",
+  "total_charge": 1585.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Romero, Daniel",
+  "patient_dob": "1986-05-16",
+  "member_id": "HHP152588544",
+  "provider_name": "Maple Grove Primary Care",
+  "provider_npi": "1372159019",
+  "tax_id": "10-3537804",
+  "date_of_service": "2026-08-25",
+  "date_received": "2026-11-21",
+  "prior_auth": "",
+  "total_charge": 173.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "I10",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "I10",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

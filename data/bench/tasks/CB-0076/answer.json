@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Daniel",
+  "patient_dob": "1985-04-03",
+  "member_id": "HHP728765263",
+  "provider_name": "Harbor Internal Medicine",
+  "provider_npi": "1777741210",
+  "tax_id": "53-5441883",
+  "date_of_service": "2026-10-24",
+  "date_received": "2026-11-22",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

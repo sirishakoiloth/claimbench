@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Whitaker, Mateo",
+  "patient_dob": "1958-04-11",
+  "member_id": "HHP313271411",
+  "provider_name": "Bayside Medical Group",
+  "provider_npi": "2253888533",
+  "tax_id": "88-4274007",
+  "date_of_service": "2026-11-02",
+  "date_received": "2026-11-11",
+  "prior_auth": "",
+  "total_charge": 170.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "93000",
+    "icd": "I10",
+    "units": 1,
+    "charge": 60.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

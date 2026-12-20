@@ -1,0 +1,8 @@
+{
+ "task_id": "CB-0067",
+ "scenario": "missing_prior_auth",
+ "difficulty": "easy",
+ "issues": [
+  "missing_prior_auth"
+ ]
+}

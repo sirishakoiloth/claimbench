@@ -1,0 +1,37 @@
+{
+ "fields": {
+  "patient_name": "Sato, Maria",
+  "patient_dob": "2003-09-25",
+  "member_id": "HHP641564293",
+  "provider_name": "Prairie Imaging Center",
+  "provider_npi": "1993518197",
+  "tax_id": "17-4455413",
+  "date_of_service": "2026-10-12",
+  "date_received": "2026-11-28",
+  "prior_auth": "",
+  "total_charge": 150.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "J06.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "90686",
+    "icd": "",
+    "units": 1,
+    "charge": 40.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi",
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "2.1",
+  "6.1"
+ ]
+}

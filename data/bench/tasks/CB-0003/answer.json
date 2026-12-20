@@ -1,0 +1,31 @@
+{
+ "fields": {
+  "patient_name": "Nakamura, Ravi",
+  "patient_dob": "1997-12-17",
+  "member_id": "HHP773592740",
+  "provider_name": "North Hills Primary Care",
+  "provider_npi": "2486205794",
+  "tax_id": "76-8056971",
+  "date_of_service": "2026-08-22",
+  "date_received": "2026-11-14",
+  "prior_auth": "",
+  "total_charge": 150.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "J06.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "90686",
+    "icd": "J06.9",
+    "units": 1,
+    "charge": 40.0
+   }
+  ]
+ },
+ "decision": "approve",
+ "reasons": [],
+ "citations": []
+}

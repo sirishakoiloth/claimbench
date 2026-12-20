@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Chen, Carlos",
+  "patient_dob": "1952-03-21",
+  "member_id": "HHP273577842",
+  "provider_name": "North Hills Primary Care",
+  "provider_npi": "2486205794",
+  "tax_id": "76-8056971",
+  "date_of_service": "2026-08-26",
+  "date_received": "2026-11-13",
+  "prior_auth": "",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

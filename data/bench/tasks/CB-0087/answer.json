@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Lindqvist, Aisha",
+  "patient_dob": "2002-12-10",
+  "member_id": "HHP371884545",
+  "provider_name": "Harbor Physical Therapy",
+  "provider_npi": "2797543230",
+  "tax_id": "20-6037344",
+  "date_of_service": "2026-09-09",
+  "date_received": "2026-11-21",
+  "prior_auth": "PA5486638",
+  "total_charge": 1610.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "total_mismatch"
+ ],
+ "citations": [
+  "6.2"
+ ]
+}

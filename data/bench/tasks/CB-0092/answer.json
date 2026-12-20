@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Esposito, James",
+  "patient_dob": "1980-07-09",
+  "member_id": "HHP767549003",
+  "provider_name": "Maple Grove Primary Care",
+  "provider_npi": "1372159016",
+  "tax_id": "10-3537804",
+  "date_of_service": "2026-10-28",
+  "date_received": "2026-11-19",
+  "prior_auth": "PA5983567",
+  "total_charge": 1555.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "total_mismatch"
+ ],
+ "citations": [
+  "6.2"
+ ]
+}

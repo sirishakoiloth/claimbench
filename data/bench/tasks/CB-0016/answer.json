@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Jansen, Kwame",
+  "patient_dob": "1975-07-11",
+  "member_id": "HHP402522508",
+  "provider_name": "Harbor Imaging Center",
+  "provider_npi": "1385280844",
+  "tax_id": "92-2526903",
+  "date_of_service": "2026-11-19",
+  "date_received": "2026-11-28",
+  "prior_auth": "PA8488468",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

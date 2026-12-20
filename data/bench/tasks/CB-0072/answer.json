@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Okafor, Maria",
+  "patient_dob": "1949-05-28",
+  "member_id": "HHP230650282",
+  "provider_name": "Stonebridge Internal Medicine",
+  "provider_npi": "2034236671",
+  "tax_id": "20-3791163",
+  "date_of_service": "2026-09-17",
+  "date_received": "2026-11-23",
+  "prior_auth": "",
+  "total_charge": 1585.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "missing_prior_auth"
+ ],
+ "citations": [
+  "5.1"
+ ]
+}

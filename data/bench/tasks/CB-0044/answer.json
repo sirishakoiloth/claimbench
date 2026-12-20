@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Underwood, Maria",
+  "patient_dob": "1998-08-18",
+  "member_id": "HHP154524949",
+  "provider_name": "Prairie Imaging Center",
+  "provider_npi": "1993518194",
+  "tax_id": "17-4455413",
+  "date_of_service": "2026-10-17",
+  "date_received": "2026-11-08",
+  "prior_auth": "",
+  "total_charge": 212.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Ravi",
+  "patient_dob": "1981-06-05",
+  "member_id": "HHP837395613",
+  "provider_name": "Harbor Family Medicine",
+  "provider_npi": "2511637261",
+  "tax_id": "91-6578712",
+  "date_of_service": "2026-09-28",
+  "date_received": "2026-11-16",
+  "prior_auth": "PA7571390",
+  "total_charge": 1315.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "72148",
+    "icd": "M54.50",
+    "units": 1,
+    "charge": 1150.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}

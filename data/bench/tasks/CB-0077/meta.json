@@ -1,0 +1,8 @@
+{
+ "task_id": "CB-0077",
+ "scenario": "missing_diagnosis",
+ "difficulty": "medium",
+ "issues": [
+  "missing_diagnosis"
+ ]
+}

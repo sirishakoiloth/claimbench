@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Fischer, Priya",
+  "patient_dob": "1989-05-02",
+  "member_id": "HHP593333846",
+  "provider_name": "Stonebridge Internal Medicine",
+  "provider_npi": "2034236671",
+  "tax_id": "20-3791163",
+  "date_of_service": "2026-09-19",
+  "date_received": "2026-11-16",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "R07.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

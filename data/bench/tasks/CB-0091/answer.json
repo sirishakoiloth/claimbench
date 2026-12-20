@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Nakamura, Kwame",
+  "patient_dob": "1969-10-03",
+  "member_id": "HHP487308683",
+  "provider_name": "Prairie Medical Group",
+  "provider_npi": "1684656329",
+  "tax_id": "20-3956442",
+  "date_of_service": "2026-11-12",
+  "date_received": "2026-11-24",
+  "prior_auth": "",
+  "total_charge": 198.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "E11.9",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "E11.9",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "total_mismatch"
+ ],
+ "citations": [
+  "6.2"
+ ]
+}

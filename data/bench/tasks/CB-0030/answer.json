@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Esposito, James",
+  "patient_dob": "1980-07-09",
+  "member_id": "HHP767549003",
+  "provider_name": "Cedar Point Imaging Center",
+  "provider_npi": "2261169579",
+  "tax_id": "11-1867304",
+  "date_of_service": "2026-09-14",
+  "date_received": "2026-11-07",
+  "prior_auth": "PA2493694",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

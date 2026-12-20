@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Leah",
+  "patient_dob": "1990-01-13",
+  "member_id": "HHP455943145",
+  "provider_name": "Bayside Health Clinic",
+  "provider_npi": "2551313739",
+  "tax_id": "53-4428816",
+  "date_of_service": "2026-05-30",
+  "date_received": "2026-11-11",
+  "prior_auth": "PA1552198",
+  "total_charge": 945.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "70450",
+    "icd": "R51.9",
+    "units": 1,
+    "charge": 780.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "timely_filing"
+ ],
+ "citations": [
+  "4.1"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "fields": {
+  "patient_name": "Dimitrov, Ethan",
+  "patient_dob": "1971-06-13",
+  "member_id": "HHP439386217",
+  "provider_name": "Oak Park Health Clinic",
+  "provider_npi": "1550326247",
+  "tax_id": "58-3831021",
+  "date_of_service": "2026-10-07",
+  "date_received": "2026-11-12",
+  "prior_auth": "",
+  "total_charge": 182.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled",
+  "total_mismatch"
+ ],
+ "citations": [
+  "2.2",
+  "6.2"
+ ]
+}

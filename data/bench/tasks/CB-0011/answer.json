@@ -1,0 +1,37 @@
+{
+ "fields": {
+  "patient_name": "Nakamura, Kwame",
+  "patient_dob": "1969-10-03",
+  "member_id": "HHP487308683",
+  "provider_name": "Riverside Physical Therapy",
+  "provider_npi": "2131860910",
+  "tax_id": "38-2037872",
+  "date_of_service": "2026-09-20",
+  "date_received": "2026-11-15",
+  "prior_auth": "",
+  "total_charge": 212.0,
+  "lines": [
+   {
+    "cpt": "99203",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "85025",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 32.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "Z00.00",
+    "units": 1,
+    "charge": 15.0
+   }
+  ]
+ },
+ "decision": "approve",
+ "reasons": [],
+ "citations": []
+}

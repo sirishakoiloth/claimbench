@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Ibrahim, Zoe",
+  "patient_dob": "1945-08-02",
+  "member_id": "HHP621621687",
+  "provider_name": "Stonebridge Physical Therapy",
+  "provider_npi": "1308246283",
+  "tax_id": "25-6175466",
+  "date_of_service": "2026-10-09",
+  "date_received": "2026-11-08",
+  "prior_auth": "PA2986801",
+  "total_charge": 1570.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "K21.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "74177",
+    "icd": "R10.9",
+    "units": 1,
+    "charge": 1420.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "total_mismatch"
+ ],
+ "citations": [
+  "6.2"
+ ]
+}

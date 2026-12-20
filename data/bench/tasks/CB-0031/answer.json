@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Quinn, Mateo",
+  "patient_dob": "1969-02-16",
+  "member_id": "HHP399497598",
+  "provider_name": "Cedar Point Family Medicine",
+  "provider_npi": "1821167347",
+  "tax_id": "71-6276870",
+  "date_of_service": "2026-11-04",
+  "date_received": "2026-11-25",
+  "prior_auth": "",
+  "total_charge": 280.0,
+  "lines": [
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   },
+   {
+    "cpt": "97110",
+    "icd": "M54.50",
+    "units": 2,
+    "charge": 140.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "provider_not_enrolled"
+ ],
+ "citations": [
+  "2.2"
+ ]
+}

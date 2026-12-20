@@ -1,0 +1,41 @@
+{
+ "fields": {
+  "patient_name": "Brennan, Priya",
+  "patient_dob": "1960-02-06",
+  "member_id": "HHP381207931",
+  "provider_name": "Harbor Physical Therapy",
+  "provider_npi": "2797543230",
+  "tax_id": "20-6037344",
+  "date_of_service": "2026-10-31",
+  "date_received": "2026-11-07",
+  "prior_auth": "",
+  "total_charge": 173.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "I10",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "I10",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "member_not_eligible"
+ ],
+ "citations": [
+  "3.1"
+ ]
+}

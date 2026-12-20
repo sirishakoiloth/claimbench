@@ -1,0 +1,37 @@
+{
+ "fields": {
+  "patient_name": "Vasquez, Ravi",
+  "patient_dob": "1992-09-18",
+  "member_id": "HHP198721895",
+  "provider_name": "Stonebridge Internal Medicine",
+  "provider_npi": "2034236671",
+  "tax_id": "20-3791163",
+  "date_of_service": "2026-10-03",
+  "date_received": "2026-11-13",
+  "prior_auth": "",
+  "total_charge": 173.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "I10",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "36415",
+    "icd": "E11.9",
+    "units": 1,
+    "charge": 15.0
+   },
+   {
+    "cpt": "80053",
+    "icd": "I10",
+    "units": 1,
+    "charge": 48.0
+   }
+  ]
+ },
+ "decision": "approve",
+ "reasons": [],
+ "citations": []
+}

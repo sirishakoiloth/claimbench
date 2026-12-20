@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Whitaker, Ethan",
+  "patient_dob": "2003-09-19",
+  "member_id": "HHP631085639",
+  "provider_name": "Cedar Point Imaging Center",
+  "provider_npi": "1018263305",
+  "tax_id": "42-4569852",
+  "date_of_service": "2026-10-22",
+  "date_received": "2026-11-07",
+  "prior_auth": "",
+  "total_charge": 150.0,
+  "lines": [
+   {
+    "cpt": "99213",
+    "icd": "J06.9",
+    "units": 1,
+    "charge": 110.0
+   },
+   {
+    "cpt": "90686",
+    "icd": "",
+    "units": 1,
+    "charge": 40.0
+   }
+  ]
+ },
+ "decision": "pend",
+ "reasons": [
+  "missing_diagnosis"
+ ],
+ "citations": [
+  "6.1"
+ ]
+}

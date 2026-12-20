@@ -1,0 +1,35 @@
+{
+ "fields": {
+  "patient_name": "Hollis, Wei",
+  "patient_dob": "1954-05-05",
+  "member_id": "HHP602227527",
+  "provider_name": "Maple Grove Internal Medicine",
+  "provider_npi": "2559797118",
+  "tax_id": "44-8954050",
+  "date_of_service": "2026-09-01",
+  "date_received": "2026-11-22",
+  "prior_auth": "",
+  "total_charge": 260.0,
+  "lines": [
+   {
+    "cpt": "99214",
+    "icd": "J18.9",
+    "units": 1,
+    "charge": 165.0
+   },
+   {
+    "cpt": "71046",
+    "icd": "R07.9",
+    "units": 1,
+    "charge": 95.0
+   }
+  ]
+ },
+ "decision": "deny",
+ "reasons": [
+  "invalid_npi"
+ ],
+ "citations": [
+  "2.1"
+ ]
+}
