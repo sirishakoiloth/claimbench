@@ -202,7 +202,10 @@ def normalize_date(s: str) -> str:
         if m:
             a, b, c = (int(x) for x in m.groups())
             y, mo, d = (a, b, c) if order == "ymd" else (c, a, b)
-            return date(y, mo, d).isoformat()
+            try:
+                return date(y, mo, d).isoformat()
+            except ValueError:  # right shape, impossible date (month 13): leave it as written, so it grades as wrong
+                return s
     from datetime import datetime
     for fmt in ("%b %d %Y", "%B %d %Y", "%b %d, %Y", "%B %d, %Y"):
         try:

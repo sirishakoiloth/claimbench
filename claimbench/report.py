@@ -2,7 +2,8 @@
 
     python -m claimbench.report          # writes results/LEADERBOARD.md
 
-Set PRICE_INPUT_PER_MTOK / PRICE_OUTPUT_PER_MTOK (USD per million tokens) to add cost per claim.
+Set PRICES_PER_MTOK to add cost per claim: model=input/output in USD per million tokens, comma-separated,
+e.g. PRICES_PER_MTOK="model-a=2/10,model-b=0.10/0.50". Models without a price show no cost.
 """
 
 import json
@@ -18,9 +19,21 @@ def _rows(path: Path) -> list[dict]:
     return [json.loads(ln) for ln in path.read_text().splitlines() if ln.strip()]
 
 
+def model_prices() -> dict[str, tuple[float, float]]:
+    prices = {}
+    for item in filter(None, (s.strip() for s in os.getenv("PRICES_PER_MTOK", "").split(","))):
+        try:
+            model, rates = item.split("=")
+            pin, pout = rates.split("/")
+            prices[model.strip()] = (float(pin), float(pout))
+        except ValueError:
+            raise ValueError(f"PRICES_PER_MTOK: expected model=input/output, got {item!r}") from None
+    return prices
+
+
 def summarize(rows: list[dict]) -> dict:
     n = len(rows)
-    pin, pout = float(os.getenv("PRICE_INPUT_PER_MTOK", 0)), float(os.getenv("PRICE_OUTPUT_PER_MTOK", 0))
+    pin, pout = model_prices().get(rows[0]["model"], (0, 0))
     cost = [(r["usage"].get("input_tokens", 0) * pin + r["usage"].get("output_tokens", 0) * pout) / 1e6 for r in rows]
     by = lambda key, vals: {v: [r for r in rows if r[key] == v] for v in vals}  # noqa: E731
     return {

@@ -14,6 +14,8 @@ from claimbench.generate import (SCENARIOS, build_registries, corrupt_npi, gener
                                  npi_is_valid)
 from claimbench.grade import grade
 from claimbench.reference import PRIOR_AUTH_REQUIRED, TIMELY_FILING_DAYS
+from claimbench.report import summarize
+from claimbench.run import run, sample_tasks
 
 
 @pytest.fixture(scope="module")
@@ -153,3 +155,105 @@ def test_claude_agent_loop_sends_image_and_submits(bench):
     image_block = client.requests[1]["messages"][-1]["content"][0]["content"][0]
     assert image_block["type"] == "image" and image_block["source"]["media_type"] == "image/jpeg"
     assert agent.usage()["calls"] == 2 and agent.usage()["input_tokens"] == 3000
+    for req in client.requests:  # current Claude models reject sampling parameters with a 400
+        assert not {"temperature", "top_p", "top_k"} & set(req)
+        assert req["max_tokens"] >= 16000  # thinking counts toward the limit
+
+
+@pytest.mark.parametrize("bad", ["2026-13-45", "13/45/2026", "2026-02-30"])
+def test_impossible_date_is_wrong_not_a_crash(bench, bad):
+    assert normalize_date(bad) == bad
+    task = load_tasks(bench)[0]
+    sub = task.answer()
+    sub["fields"]["date_of_service"] = bad
+    assert grade(sub, task.answer())["field_errors"] == ["date_of_service"]
+    ep = Episode(task, json.loads((bench / "registry.json").read_text()), toolset="fields")
+    obs = ep.step("check_eligibility", {"member_id": task.answer()["fields"]["member_id"], "date_of_service": bad})
+    assert obs["is_error"]
+
+
+@pytest.mark.parametrize("lines", [["x"], "x", 5, [None], [["99213"]], {"cpt": "99213"}, [{"units": [1]}],
+                                   [{"units": "inf"}], [{"charge": {}}]])
+def test_malformed_lines_score_zero_for_lines(bench, lines):
+    task = load_tasks(bench)[0]
+    sub = task.answer()
+    sub["fields"]["lines"] = lines
+    g = grade(sub, task.answer())
+    assert g["field_errors"] == ["lines"] and g["fields"] == round(10 / 11, 4)
+
+
+def test_malformed_submission_is_graded(bench):
+    task = next(t for t in load_tasks(bench) if t.meta["scenario"] == "timely_filing")
+    for junk in ("x", 5, ["x"], [{"a": 1}], None):
+        g = grade({"fields": junk, "decision": junk, "reasons": junk, "citations": junk}, task.answer())
+        # a claim with no prior auth still matches a missing one; nothing else earns credit
+        assert set(g["field_errors"]) >= {"member_id", "date_of_service", "lines"}
+        assert g["decision"] == g["reasons"] == g["citations"] == 0 and not g["exact"]
+    # an extra junk line lowers the score instead of being ignored
+    sub = task.answer()
+    sub["fields"]["lines"].append("junk")
+    assert grade(sub, task.answer())["field_errors"] == ["lines"]
+
+
+def test_exact_ignores_reason_code_case(bench):
+    task = next(t for t in load_tasks(bench) if t.meta["scenario"] == "timely_filing")
+    sub = task.answer()
+    sub["reasons"] = [f" {r.upper()} " for r in sub["reasons"]]
+    g = grade(sub, task.answer())
+    assert g["reasons"] == 1.0 and g["exact"]
+    sub["reasons"].append("invalid_npi")
+    assert not grade(sub, task.answer())["exact"]
+
+
+def test_limit_samples_across_scenarios():
+    tasks = load_tasks(Path(__file__).parent.parent / "data" / "bench")
+    ten = sample_tasks(tasks, 10)
+    assert len(ten) == 10
+    assert {t.meta["scenario"] for t in ten} == set(SCENARIOS)
+    assert {t.meta["difficulty"] for t in ten} == {"easy", "medium", "hard"}
+    assert sample_tasks(tasks, 20)[:10] == ten  # raising the limit keeps the tasks already done
+    assert sample_tasks(tasks, None) == tasks
+    everything = sample_tasks(tasks, 1000)
+    assert len(everything) == len(tasks) and {t.id for t in everything} == {t.id for t in tasks}
+
+
+class FlakyAgent(OracleAgent):
+    """Fails on chosen tasks, like an API outage."""
+
+    def __init__(self, failing):
+        self.failing, self.ran = set(failing), []
+
+    def run(self, ep):
+        self.ran.append(ep.task.id)
+        if ep.task.id in self.failing:
+            raise RuntimeError("overloaded")
+        super().run(ep)
+
+
+def test_rerun_retries_errors_and_keeps_finished_tasks(bench, tmp_path):
+    ids = [t.id for t in sample_tasks(load_tasks(bench), 3)]
+    out = run(FlakyAgent(ids[:2]), bench, "fields", tmp_path, limit=3)
+    rows = [json.loads(ln) for ln in out.read_text().splitlines()]
+    assert [bool(r["error"]) for r in rows] == [True, True, False]
+
+    second = FlakyAgent([ids[1]])
+    run(second, bench, "fields", tmp_path, limit=3)
+    assert second.ran == ids[:2]  # the finished task isn't run again
+    rows = {r["task_id"]: r for r in map(json.loads, out.read_text().splitlines())}
+    assert len(out.read_text().splitlines()) == len(rows) == 3  # retries replace rows, not duplicate them
+    assert rows[ids[0]]["score"] == 1.0 and rows[ids[1]]["error"] and rows[ids[2]]["score"] == 1.0
+
+
+def test_cost_uses_each_models_own_price(bench, tmp_path, monkeypatch):
+    rows = [json.loads(ln) for ln in run(OracleAgent(), bench, "fields", tmp_path, limit=2).read_text().splitlines()]
+
+    def cost(model):
+        usage = {"input_tokens": 1_000_000, "output_tokens": 100_000}
+        return summarize([{**r, "model": model, "usage": usage} for r in rows])["avg_cost_usd"]
+
+    monkeypatch.setenv("PRICES_PER_MTOK", "model-a=2/10, model-b=0.10/0.50")
+    assert cost("model-a") == pytest.approx(3.0) and cost("model-b") == pytest.approx(0.15)
+    assert cost("unpriced") is None
+    monkeypatch.setenv("PRICES_PER_MTOK", "model-a=2")
+    with pytest.raises(ValueError, match="model=input/output"):
+        cost("model-a")

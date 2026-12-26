@@ -36,7 +36,7 @@ def _tool_result(call_id: str, obs: dict) -> dict:
 class ClaudeAgent(Agent):
     name = "claude"
 
-    def __init__(self, model: str | None = None, client=None, max_tokens: int = 2500):
+    def __init__(self, model: str | None = None, client=None, max_tokens: int = 16000):
         if client is None:
             import anthropic
             client = anthropic.Anthropic()
@@ -55,8 +55,8 @@ class ClaudeAgent(Agent):
                                                  f"You have at most {ep.max_steps} tool calls."}]
         while not ep.done:
             t0 = time.perf_counter()
-            resp = self.client.messages.create(model=self.model, max_tokens=self.max_tokens, temperature=0,
-                                               system=SYSTEM, tools=tools, messages=messages)
+            resp = self.client.messages.create(model=self.model, max_tokens=self.max_tokens, system=SYSTEM,
+                                               tools=tools, messages=messages)
             self._usage["seconds"] += time.perf_counter() - t0
             self._usage["calls"] += 1
             self._usage["input_tokens"] += resp.usage.input_tokens

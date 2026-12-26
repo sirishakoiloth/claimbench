@@ -7,13 +7,15 @@
     python -m claimbench.run --agent claude --model claude-haiku-5-5 --limit 20
 
 Results go to results/runs/<agent>__<model>__<toolset>.jsonl, one line per task.
-Reruns skip tasks already in the file, so an interrupted run picks up where it stopped.
+Reruns skip tasks already graded, so an interrupted run picks up where it stopped. Tasks that hit an error
+(an API outage, say) are dropped from the file and tried again.
 """
 
 import argparse
 import json
 import os
 import time
+from itertools import zip_longest
 from pathlib import Path
 
 from claimbench.agents import OracleAgent, RulesAgent
@@ -32,12 +34,42 @@ def make_agent(name: str, model: str | None):
     raise ValueError(name)
 
 
+def sample_tasks(tasks: list, limit: int | None) -> list:
+    """The first `limit` tasks, taken evenly across scenarios and difficulties.
+
+    The index is grouped by scenario, so a plain slice would be all clean claims. The order is fixed and
+    a smaller limit is a prefix of a larger one, so raising the limit reuses finished tasks.
+    """
+    if not limit:
+        return tasks
+    groups: dict[str, list] = {}
+    for t in tasks:
+        groups.setdefault(t.meta["scenario"], []).append(t)
+    # Difficulty cycles within a scenario, so starting each group one task later mixes difficulties too.
+    rotated = [g[i % len(g):] + g[:i % len(g)] for i, g in enumerate(groups.values())]
+    return [t for round_ in zip_longest(*rotated) for t in round_ if t is not None][:limit]
+
+
+def finished_tasks(out: Path) -> set[str]:
+    """IDs already graded in a run file. Rows that ended in an error are removed so those tasks run again."""
+    if not out.exists():
+        return set()
+    lines = [ln for ln in out.read_text().splitlines() if ln.strip()]
+    rows = [json.loads(ln) for ln in lines]
+    keep = [ln for ln, r in zip(lines, rows) if not r.get("error")]
+    if len(keep) < len(lines):
+        tmp = out.with_suffix(".tmp")  # replace in one step, so an interruption can't lose finished rows
+        tmp.write_text("".join(ln + "\n" for ln in keep))
+        tmp.replace(out)
+    return {r["task_id"] for r in rows if not r.get("error")}
+
+
 def run(agent, data: Path, toolset: str, out_dir: Path, limit: int | None = None, max_steps: int = 15) -> Path:
-    tasks = load_tasks(data)[:limit] if limit else load_tasks(data)
+    tasks = sample_tasks(load_tasks(data), limit)
     registry = json.loads((data / "registry.json").read_text())
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / f"{agent.name}__{agent.model.replace('/', '_')}__{toolset}.jsonl"
-    done = {json.loads(ln)["task_id"] for ln in out.read_text().splitlines()} if out.exists() else set()
+    done = finished_tasks(out)
 
     with out.open("a") as fh:
         for i, task in enumerate(tasks, 1):

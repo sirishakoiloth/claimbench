@@ -35,13 +35,24 @@ def _norm(field: str, v) -> str:
     if field == "units":
         try:
             return str(int(float(v)))
-        except ValueError:
+        except (TypeError, ValueError, OverflowError):
             return str(v)
     return re.sub(r"[\s\-]", "", str(v).upper()) if field in ("provider_npi", "member_id", "prior_auth", "cpt", "icd") \
         else str(v).strip().upper()
 
 
-def _line_key(ln: dict) -> tuple:
+def _as_list(v) -> list:
+    """Agents sometimes send a bare value where a list belongs."""
+    return v if isinstance(v, list) else [v] if v else []
+
+
+def _codes(v) -> list[str]:
+    return [str(c).strip().lower() for c in _as_list(v)]
+
+
+def _line_key(ln) -> tuple:
+    if not isinstance(ln, dict):
+        return ("malformed", str(ln))  # still counts as a submitted line, but can't match a real one
     return tuple(_norm(k, ln.get(k)) for k in ("cpt", "icd", "charge", "units"))
 
 
@@ -57,18 +68,20 @@ def grade(submission: dict | None, answer: dict) -> dict:
     if not submission:
         return {"score": 0.0, "exact": False, "submitted": False, "fields": 0.0, "decision": 0.0,
                 "reasons": 0.0, "citations": 0.0, "field_errors": SCALAR_FIELDS + ["lines"]}
-    pf, gf = submission.get("fields") or {}, answer["fields"]
+    pf, gf = submission.get("fields"), answer["fields"]
+    pf = pf if isinstance(pf, dict) else {}
     errors = [f for f in SCALAR_FIELDS if _norm(f, pf.get(f)) != _norm(f, gf.get(f))]
-    pl, gl = Counter(map(_line_key, pf.get("lines") or [])), Counter(map(_line_key, gf["lines"]))
+    pl, gl = Counter(map(_line_key, _as_list(pf.get("lines")))), Counter(map(_line_key, gf["lines"]))
     lines_score = sum((pl & gl).values()) / max(sum(pl.values()), sum(gl.values()))
     if lines_score < 1:
         errors.append("lines")
     fields = (len(SCALAR_FIELDS) - len([e for e in errors if e != "lines"]) + lines_score) / (len(SCALAR_FIELDS) + 1)
 
     decision = float(str(submission.get("decision", "")).lower() == answer["decision"])
-    reasons = f1([str(r).lower() for r in submission.get("reasons") or []], answer["reasons"])
-    citations = f1([str(c).strip().lstrip("§") for c in submission.get("citations") or []], answer["citations"])
+    pred_reasons = _codes(submission.get("reasons"))
+    reasons = f1(pred_reasons, answer["reasons"])
+    citations = f1([c.lstrip("§").strip() for c in _codes(submission.get("citations"))], answer["citations"])
     parts = {"fields": fields, "decision": decision, "reasons": reasons, "citations": citations}
     return {"score": round(sum(WEIGHTS[k] * v for k, v in parts.items()), 4),
-            "exact": bool(decision and set(submission.get("reasons") or []) == set(answer["reasons"])),
+            "exact": bool(decision and set(pred_reasons) == set(answer["reasons"])),
             "submitted": True, **{k: round(v, 4) for k, v in parts.items()}, "field_errors": errors}

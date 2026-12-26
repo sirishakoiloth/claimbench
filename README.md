@@ -92,7 +92,7 @@ Requires Python 3.10+ and Tesseract (`brew install tesseract` on macOS).
 
 ```bash
 pip install -r requirements.txt
-pytest -q                                                  # 17 tests
+pytest -q                                                  # 34 tests
 
 python -m claimbench.run --agent rules                     # baseline, no API key needed
 
@@ -105,7 +105,7 @@ python -m claimbench.run --agent claude --model claude-haiku-5-5 --toolset visio
 python -m claimbench.report                                # writes results/LEADERBOARD.md
 ```
 
-Use `--limit 10` for a quick first pass. Runs resume where they left off. Set `PRICE_INPUT_PER_MTOK` and `PRICE_OUTPUT_PER_MTOK` to add cost per claim to the leaderboard.
+Use `--limit 10` for a quick first pass; it samples evenly across scenarios. Runs resume where they left off, and tasks that hit an API error are tried again. Set `PRICES_PER_MTOK` (`model=input/output` in USD per million tokens, comma-separated) to add cost per claim to the leaderboard.
 
 To regenerate the dataset, or make a bigger one:
 
